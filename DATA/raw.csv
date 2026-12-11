@@ -1,9 +1,11 @@
 time,place,mag,mag_type,depth_km,significance,tsunami
-2026-12-11 05:36:11,"8 km E of Minto, Alaska",3.0,ml,8.4,138,0
+2026-12-11 06:40:12,"9 km NNW of Minto, Alaska",2.6,ml,9.9,104,0
+2026-12-11 05:36:10,"3 km NE of Minto, Alaska",3.0,ml,5.0,138,0
 2026-12-11 05:19:54,"7 km NNW of Minto, Alaska",3.2,ml,0.5,158,0
 2026-12-11 05:00:44,"8 km NNW of Minto, Alaska",5.2,ml,5.0,956,0
-2026-12-11 04:47:02,"1 km S of Puako, Hawaii",3.12,ml,9.68,150,0
+2026-12-11 04:47:02,"1 km S of Puako, Hawaii",3.12,ml,9.68,166,0
 2026-12-11 04:01:27,"13 km SSE of Honaunau-Napoopoo, Hawaii",2.66,ml,15.8599996566772,109,0
+2026-12-11 03:42:19,"9 km S of Punta Cana, Dominican Republic",3.55,md,129.0,194,0
 2026-12-11 03:11:20,south of the Fiji Islands,4.6,mb,601.711,326,0
 2026-12-11 03:09:04,"17 km NW of Parkfield, CA",2.71,md,4.15999984741211,113,0
 2026-12-11 02:41:14,"12 km SE of Isabel Segunda, Puerto Rico",3.54,md,22.0,193,0
@@ -32,6 +34,7 @@ time,place,mag,mag_type,depth_km,significance,tsunami
 2026-12-10 11:03:09,"16 km E of Coso Junction, CA",3.72,mw,1.86,215,0
 2026-12-10 10:23:32,"235 km WSW of Adak, Alaska",3.5,ml,5.0,188,0
 2026-12-10 09:59:41,"50 km W of Tatitlek, Alaska",2.7,ml,18.8,112,0
+2026-12-10 08:26:44,"237 km WSW of Adak, Alaska",3.1,ml,5.3,148,0
 2026-12-10 08:04:36,"7 km WNW of Dhārchula, India",4.3,mb,19.657,284,0
 2026-12-10 07:39:42,"269 km ESE of Attu Station, Alaska",4.9,mb,10.0,369,0
 2026-12-10 07:32:26,"91 km SSE of King Cove, Alaska",2.5,ml,25.4,96,0
@@ -496,6 +499,3 @@ time,place,mag,mag_type,depth_km,significance,tsunami
 2026-12-04 03:29:09,"145 km S of Unalaska, Alaska",2.5,ml,1.15,96,0
 2026-12-04 03:23:29,"134 km WSW of Adak, Alaska",2.7,ml,23.0,112,0
 2026-12-04 03:23:21,"121 km S of Unalaska, Alaska",5.4,mww,17.493,449,0
-2026-12-04 03:16:56,"8 km NNW of Akhiok, Alaska",2.6,ml,1.0,104,0
-2026-12-04 03:03:03,"137 km S of Unalaska, Alaska",2.5,ml,10.0,96,0
-2026-12-04 02:44:21,"120 km ENE of Hihifo, Tonga",4.8,mb,10.0,354,0
